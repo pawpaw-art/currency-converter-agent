@@ -1,0 +1,8 @@
+name = "currency-converter-agent"
+main = "src/worker.ts"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+RECEIVING_ADDRESS = "0xb52F425949B8C487ae1abbfE5EBC87E613d9AaB1"
+PAYMENT_NETWORK = "base"

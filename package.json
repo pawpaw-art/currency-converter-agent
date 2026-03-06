@@ -1,0 +1,21 @@
+{
+  "name": "currency-converter-agent",
+  "version": "1.0.0",
+  "description": "Lucid Agent: currency converter with x402 micropayments. Built via TaskMarket.",
+  "scripts": {
+    "start": "bun run src/worker.ts",
+    "dev": "bun --watch src/worker.ts",
+    "deploy": "wrangler deploy",
+    "cf:dev": "wrangler dev"
+  },
+  "dependencies": {
+    "@lucid-agents/http": "^0.3.0",
+    "@lucid-agents/payments": "^0.3.0",
+    "hono": "^4.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/bun": "latest",
+    "wrangler": "^3.0.0"
+  }
+}
